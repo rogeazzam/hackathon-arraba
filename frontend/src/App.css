@@ -1,0 +1,87 @@
+.chat-fab {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+}
+
+.chat-icon {
+  padding: 10px 12px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: rgb(25, 25, 68);
+  align-items: center;
+  cursor: pointer;
+}
+
+.popup-chat {
+  position: absolute;
+  right: 0;
+  bottom: 4rem;
+  width: 30rem;
+  height: 45rem;
+  max-height: min(70vh, 520px);
+  display: none;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .12);
+  overflow: hidden;
+  transition: opacity .15s ease, visibility .15s ease;
+  z-index: 1000;
+}
+
+/* show on hover/focus */
+.chat-fab:hover,
+.chat-fab:focus-within {
+  padding-top: 4rem;
+}
+
+.chat-fab:hover .popup-chat,
+.chat-fab:focus-within .popup-chat {
+  display: block;
+}
+
+.popup-chat .chat-container {
+  height: 100%;
+  width: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+.popup-chat .chat-header {
+  flex: 0 0 auto;
+}
+
+.popup-chat .chat-main {
+  max-width: none;
+  margin: 0;
+  padding: 0.75rem;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.popup-chat .chat-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 0;
+  box-shadow: none;
+}
+
+.popup-chat .chat-messages {
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0;
+  background: transparent;
+}
+
+.popup-chat .chat-input-area {
+  flex: 0 0 auto;
+  padding: 0.75rem;
+  border-top: 1px solid #f3f4f6;
+}

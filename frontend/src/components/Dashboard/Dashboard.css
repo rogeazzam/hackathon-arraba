@@ -1,0 +1,52 @@
+.dashboard-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 2.5rem auto;
+  padding: 2.5rem 2rem;
+  background: linear-gradient(135deg, #eaf6ff 0%, #f9f9f9 100%);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(0,120,212,0.10);
+}
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+.dashboard-header h1 {
+  font-size: 2.3rem;
+  margin-bottom: 0.7rem;
+  font-weight: 800;
+  color: #0078d4;
+}
+.dashboard-header p {
+  font-size: 1.15rem;
+  color: #444;
+}
+.dashboard-specialists {
+  margin-bottom: 2rem;
+}
+.specialists-placeholder {
+  background: #eaf6ff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  color: #555;
+}
+.dashboard-actions {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.dashboard-actions h2 {
+  margin-bottom: 1rem;
+}
+.dashboard-actions ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+  color: #0078d4;
+}

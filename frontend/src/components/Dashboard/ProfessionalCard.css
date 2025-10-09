@@ -1,0 +1,96 @@
+.book-btn {
+  margin-top: 0.7rem;
+  background: linear-gradient(90deg, #0078d4 60%, #005fa3 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,120,212,0.10);
+  transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+.book-btn:hover:not(:disabled) {
+  background: linear-gradient(90deg, #005fa3 60%, #0078d4 100%);
+  box-shadow: 0 4px 16px rgba(0,120,212,0.15);
+  transform: scale(1.04);
+}
+.book-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+.booking-message {
+  margin-top: 0.5rem;
+  font-size: 0.98rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  font-weight: 500;
+}
+.booking-message.success {
+  background: #eaffea;
+  color: #2e7d32;
+}
+.booking-message.error {
+  background: #ffeaea;
+  color: #d32f2f;
+}
+.professional-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+  padding: 2rem 1.5rem;
+  margin-bottom: 1.5rem;
+  min-width: 240px;
+  max-width: 370px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+  position: relative;
+}
+.professional-card:hover {
+  box-shadow: 0 8px 32px rgba(0,120,212,0.15);
+  transform: translateY(-2px) scale(1.02);
+}
+.professional-card h3 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #222;
+}
+.professional-card .type {
+  font-weight: bold;
+  color: #0078d4;
+  background: #eaf6ff;
+  border-radius: 6px;
+  padding: 0.2rem 0.7rem;
+  display: inline-block;
+  font-size: 0.95rem;
+}
+.professional-card .available {
+  color: #2e7d32;
+  font-weight: bold;
+  background: #eaffea;
+  border-radius: 6px;
+  padding: 0.2rem 0.7rem;
+  display: inline-block;
+  font-size: 0.95rem;
+}
+.professional-card .unavailable {
+  color: #d32f2f;
+  font-weight: bold;
+  background: #ffeaea;
+  border-radius: 6px;
+  padding: 0.2rem 0.7rem;
+  display: inline-block;
+  font-size: 0.95rem;
+}
+.professional-card a {
+  color: #0078d4;
+  text-decoration: none;
+  font-weight: 500;
+}
+.professional-card a:hover {
+  text-decoration: underline;
+}

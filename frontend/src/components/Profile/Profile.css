@@ -1,0 +1,27 @@
+.profile-container {
+  width: 100%;
+  padding: 2rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+@media (max-width: 600px) {
+  .profile-container {
+    padding: 1rem;
+  }
+}
+.profile-details {
+  margin-bottom: 1rem;
+}
+.profile-reviews {
+  background: #eaf6ff;
+  padding: 1rem;
+  border-radius: 8px;
+}
+.profile-reviews ul {
+  list-style: none;
+  padding: 0;
+}
+.profile-reviews li {
+  margin-bottom: 0.5rem;
+}

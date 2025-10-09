@@ -1,0 +1,31 @@
+.upload-fix-container {
+  width: 100%;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+@media (max-width: 600px) {
+  .upload-fix-container {
+    padding: 1rem;
+  }
+}
+.upload-fix-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.upload-fix-form input, .upload-fix-form textarea {
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.upload-fix-form button {
+  background: #0078d4;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem;
+  cursor: pointer;
+}
+.upload-fix-form button:hover {
+  background: #005fa3;
+}

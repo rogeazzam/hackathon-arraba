@@ -23,18 +23,16 @@ chats_history = {}
 
 class LLMService:
     def __init__(self, 
-                 model_name: str = "x-ai/grok-4-fast:free",
+                 model_name: str = "gpt-4.1",
                  base_url: str = "https://openrouter.ai/api/v1",
                  temperature: float = 0.0,
                  system_prompt_path: str = "helper_prompt.md",
                  history_max_turns: int = 12,):
         self.model_name = model_name
-        self.base_url = base_url
         self.temperature = temperature
         self.system_prompt_path = system_prompt_path
         self.llm = ChatOpenAI(
             api_key=api_key,
-            base_url=self.base_url,
             model=self.model_name,
             temperature=self.temperature,
         )
@@ -170,7 +168,6 @@ class LLMService:
 
         stream_llm = ChatOpenAI(
             api_key=api_key,
-            base_url=self.base_url,
             model=self.model_name,
             temperature=self.temperature,
             streaming=True,
